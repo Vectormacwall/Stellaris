@@ -14,7 +14,7 @@
 2. **Unzip** to any folder on your computer
 3. **Run** the executable file
 
-## 🎮 Features
+## 🎮 Features:
 
 - Latest 2026 version compatibility
 - Enhanced gameplay experience
